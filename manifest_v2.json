@@ -1,0 +1,47 @@
+{
+  "item": {
+    "id": "979813953207",
+    "restype": "watchface",
+    "name": "小羊报时",
+    "description": "草地上的小羊会走到一起，排成小时和分钟。轻点屏幕让羊群散开散步，再点一下回到报时。草地随时段变色，夜间亮屏时也有机会遇见小雨。开启设备息屏显示后，可以查看黑底灰白点阵时分。\n\nSheep O’Clock turns a little flock into the time. Tap to let the sheep roam, then tap again to gather them into digits. The meadow changes through the day, with occasional animated showers. Always-on display uses gray dot-matrix digits on black.",
+    "preview": [
+      "media/小羊报时-01-小羊聚拢报时.webp",
+      "media/小羊报时-02-轻点自由散步.webp",
+      "media/小羊报时-03-夜间小雨.webp"
+    ],
+    "icon": "media/小羊报时-圆形图标-512.webp",
+    "cover": "media/小羊报时-3比2横版海报-r1.jpg",
+    "author": [
+      {
+        "name": "914173667",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "0.9.0",
+      "file_name": "downloads/小羊报时-小米手环11-r20点阵息屏.bin",
+      "versionCode": 2304
+    },
+    "xmb10nfc": {
+      "version": "0.9.0",
+      "file_name": "downloads/小羊报时-小米手环11-r20点阵息屏.bin",
+      "versionCode": 2304
+    },
+    "xmb11": {
+      "version": "0.9.0",
+      "file_name": "downloads/小羊报时-小米手环11-r20点阵息屏.bin",
+      "versionCode": 2304
+    },
+    "xmb11nfc": {
+      "version": "0.9.0",
+      "file_name": "downloads/小羊报时-小米手环11-r20点阵息屏.bin",
+      "versionCode": 2304
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
